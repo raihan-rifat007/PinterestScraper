@@ -652,7 +652,7 @@ done status, total, stats, error Job completed
 
 ```bash
 # Start a scrape
-curl -X POST https://pinterestscraperr.onrender.com/api/scrape \
+curl -X POST https://pinterestscraper-by-raihann.onrender.com/api/scrape \
   -H "Content-Type: application/json" \
   -d '{
     "query": "minimal wallpaper",
@@ -664,10 +664,10 @@ curl -X POST https://pinterestscraperr.onrender.com/api/scrape \
 # → {"job_id": "abc123def456"}
 
 # Stream progress (SSE)
-curl -N https://pinterestscraperr.onrender.com/api/jobs/abc123def456/events
+curl -N https://pinterestscraper-by-raihann.onrender.com/api/jobs/abc123def456/events
 
 # Fetch final result
-curl https://pinterestscraperr.onrender.com/api/jobs/abc123def456/result
+curl https://pinterestscraper-by-raihann.onrender.com/api/jobs/abc123def456/result
 ```
 
 <br />
@@ -677,7 +677,7 @@ curl https://pinterestscraperr.onrender.com/api/jobs/abc123def456/result
 ```python
 import requests
 
-BASE = "https://test-g9v5.onrender.com"
+BASE = "https://pinterestscraper-by-raihann.onrender.com"
 
 # 1. Start scrape
 job = requests.post(f"{BASE}/api/scrape", json={
