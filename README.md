@@ -4,11 +4,7 @@
 
 <br />
 
-<a href="https://pinterestscraper-by-raihann.onrender.com?q=taylor+swift&filter=video">
-  <img src="https://img.shields.io/badge/Live%20Demo-pinterestscraperr-E60023?style=for-the-badge&logo=render&logoColor=white&labelColor=000000" alt="Live Demo" />
-</a>
-
-<br /><br />
+<br />
 
 <a href="#-features"><img src="https://img.shields.io/badge/Features-000000?style=for-the-badge" /></a>
 <a href="#-screenshots"><img src="https://img.shields.io/badge/Screenshots-000000?style=for-the-badge" /></a>
@@ -25,8 +21,8 @@
 
 <br /><br />
 
-<a href="https://github.com/raihan-rifat007/Pinterest-Scraper/stargazers"><img src="https://img.shields.io/github/stars/raihan-rifat007/Pinterest-Scraper?style=social" /></a>
-<a href="https://github.com/raihan-rifat007/Pinterest-Scraper/network/members"><img src="https://img.shields.io/github/forks/raihan-rifat007/Pinterest-Scraper?style=social" /></a>
+<a href="https://github.com/raihan-rifat007/PinterestScraper"><img src="https://img.shields.io/github/stars/raihan-rifat007/PinterestScraper?style=social" /></a>
+<a href="https://github.com/raihan-rifat007/PinterestScraper/network/members"><img src="https://img.shields.io/github/forks/raihan-rifat007/PinterestScraper?style=social" /></a>
 
 <br /><br />
 
@@ -418,8 +414,8 @@ Step-by-step:
 
 ```bash
 # 1. Clone
-git clone https://github.com/raihan-rifat007/Pinterest-Scraper.git
-cd T
+git clone https://github.com/raihan-rifat007/PinterestScraper.git
+cd PinterestScraper
 
 # 2. Create virtual environment
 python -m venv .venv
@@ -452,7 +448,7 @@ curl http://localhost:8000/api/health
 
 <div align="center">
 
-Base URL: [Website](https://pinterestscraper-by-raihann.onrender.com)
+Base URL: `http://localhost:8000` (run locally — the hosted demo is currently down)
 Interactive docs: /docs · OpenAPI JSON: /openapi.json
 
 </div>
@@ -652,7 +648,7 @@ done status, total, stats, error Job completed
 
 ```bash
 # Start a scrape
-curl -X POST https://pinterestscraper-by-raihann.onrender.com/api/scrape \
+curl -X POST http://localhost:8000/api/scrape \
   -H "Content-Type: application/json" \
   -d '{
     "query": "minimal wallpaper",
@@ -664,10 +660,10 @@ curl -X POST https://pinterestscraper-by-raihann.onrender.com/api/scrape \
 # → {"job_id": "abc123def456"}
 
 # Stream progress (SSE)
-curl -N https://pinterestscraper-by-raihann.onrender.com/api/jobs/abc123def456/events
+curl -N http://localhost:8000/api/jobs/abc123def456/events
 
 # Fetch final result
-curl https://pinterestscraper-by-raihann.onrender.com/api/jobs/abc123def456/result
+curl http://localhost:8000/api/jobs/abc123def456/result
 ```
 
 <br />
@@ -677,7 +673,7 @@ curl https://pinterestscraper-by-raihann.onrender.com/api/jobs/abc123def456/resu
 ```python
 import requests
 
-BASE = "https://pinterestscraper-by-raihann.onrender.com"
+BASE = "http://localhost:8000"
 
 # 1. Start scrape
 job = requests.post(f"{BASE}/api/scrape", json={
@@ -1127,7 +1123,7 @@ git push origin feat/amazing
 
 ```bash
 # 1. Fork & clone
-git clone https://github.com/YOUR_USERNAME/T.git
+git clone https://github.com/YOUR_USERNAME/PinterestScraper.git
 
 # 2. Create feature branch
 git checkout -b feat/amazing-feature
@@ -1165,16 +1161,16 @@ chore: Maintenance
 
 <div align="center">
 
-<a href="https://star-history.com/#raihan-rifat007/Pinterest-Scraper &Date">
-  <img src="https://api.star-history.com/svg?repos=raihan-rifat007/Pinterest-Scraper&type=Date" alt="Star History Chart" width="600" />
+<a href="https://star-history.com/#raihan-rifat007/PinterestScraper&Date">
+  <img src="https://api.star-history.com/svg?repos=raihan-rifat007/PinterestScraper&type=Date" alt="Star History Chart" width="600" />
 </a>
 
 <br /><br />
 
 If this project helped you, please consider giving it a ⭐
 
-<a href="https://github.com/raihan-rifat007/Pinterest-Scraper/stargazers">
-  <img src="https://img.shields.io/github/stars/raihan-rifat007/T?style=for-the-badge&logo=github&color=E60023&labelColor=000000" alt="Star this repo" />
+<a href="https://github.com/raihan-rifat007/PinterestScraper">
+  <img src="https://img.shields.io/github/stars/raihan-rifat007/PinterestScraper?style=for-the-badge&logo=github&color=E60023&labelColor=000000" alt="Star this repo" />
 </a>
 
 </div>
